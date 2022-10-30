@@ -6,3 +6,7 @@ De volgende punten moeten aangepast worden:
 2. Niet alle links in de webpagina zijn toegankelijk, dit betekent dat gebruikers van de webpagina die op ondersteunde of alternatieve wijze gebruik maken van de pagina niet alle links zouden kunnen vinden/openen.
 3. Tussen de kleuren van de achter- en voorgrond zit te weinig contrast, dit betekent dat mensen met visuele beperkingen dit mogelijk niet zouden kunnen lezen.
 4. In de html staat niet in welke taal de webpagina geschreven is. Dit zorgt ervoor dat screen readers ervan uit gaan dat de webpagina is geschreven in de standaardtaal naar voorkeur van de gebruiker, als de taal dan niet overeenkomt kan de screen reader mogelijk de tekst niet correct voorlezen.
+
+De oplossingen in code per aandachtspunt:
+1. Per afbeelding een alt attribuut toevoegen <img src="..." alt="...">
+2. 
