@@ -8,5 +8,7 @@ De volgende punten moeten aangepast worden:
 4. In de html staat niet in welke taal de webpagina geschreven is. Dit zorgt ervoor dat screen readers ervan uit gaan dat de webpagina is geschreven in de standaardtaal naar voorkeur van de gebruiker, als de taal dan niet overeenkomt kan de screen reader mogelijk de tekst niet correct voorlezen.
 
 De oplossingen in code per aandachtspunt:
-1. Per afbeelding een alt attribuut toevoegen <img src="..." alt="...">
-2. 
+1. Per afbeelding een alt attribuut toevoegen <img src="..." alt="...">.
+2. Zelfde oplossing als voor het bovenstaande probleem (een alt toevoegen), zodat het duidelijk is wat/waarvoor deze links dienen.
+3. De kleuren aanpassen zodat het contrast beter zichtbaar is.
+4. Om een taal aan de pagina toe te voegen de volgende code gebruiken: html lang="nl"
