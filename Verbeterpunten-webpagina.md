@@ -9,6 +9,6 @@ De volgende punten moeten aangepast worden:
 
 De oplossingen in code per aandachtspunt:
 1. Per afbeelding een alt attribuut toevoegen <pre><code><img src="..." alt="...">.<pre><code>
-2. Zelfde oplossing als voor het bovenstaande probleem (een alt toevoegen), zodat het duidelijk is wat/waarvoor deze links dienen.
+2. Zelfde oplossing als voor het bovenstaande probleem (een alt toevoegen), zodat het duidelijk is waarvoor deze links dienen.
 3. De kleuren aanpassen zodat het contrast beter zichtbaar is.
 4. Om een taal aan de pagina toe te voegen de volgende code gebruiken: html lang="nl"
